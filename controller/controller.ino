@@ -36,7 +36,7 @@
 #define READ_PERIOD_MS  2000    // one reading every 2 s
 #define FAN_ON_CENTI    3000    // fan ON  above 30.00 C
 #define FAN_OFF_CENTI   2800    // fan OFF below 28.00 C
-#define D1B_WAIT_MS     5       // W: pause between "write nonce" and "read answer"
+#define D1B_WAIT_MS     20       // W: pause between "write nonce" and "read answer"
 #define D1B_TIMEOUT_MS  50      // T: max time from nonce write to answer received
 #define I2C_TIMEOUT_MS  100     // Wire timeout (bounds clock stretching by the Pico)
 #define DEFAULT_N       3

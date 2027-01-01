@@ -40,6 +40,7 @@
 //    help
 // =====================================================================
 #include <Wire.h>
+
 #include <Preferences.h>
 #include "soc/i2c_struct.h"    // I2C0.status_reg.bus_busy
 #include "driver/gpio.h"       // gpio_get_level(): reads a pin that the I2C hardware is using
